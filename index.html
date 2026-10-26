@@ -1,21 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&disaplay=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse drug classifications, sub-categories, and active ingredients.">
     <title>Pharmacy Guide</title>
-</head>
-<body>
-    <header>
-      <div class="header">
-        <i class="fa-solid fa-prescription-bottle-medical" style="color:rgb(29, 72, 151);"></i>
-        <h2>Pharmacy Guide</h2>
-        <button>Log in</button>
-        <input type="text" placeholder="Search classes, sub-categories or ing"></input> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-top">
+          <a class="logo" href="#home">
+            <i class="fa-solid fa-prescription-bottle-medical" aria-hidden="true"></i>
+            <span>Pharmacy Guide</span>
+          </a>
+          <button class="login-button" type="button">
+            <i class="fa-regular fa-user" aria-hidden="true"></i>
+            <span>Log in</span>
+          </button>
+        </div>
+
+        <label class="search-form">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input
+            class="search-input"
+            id="searchInput"
+            type="search"
+            placeholder="Search classifications or sub-categories"
+            aria-label="Search medicines"
+            autocomplete="off"
+          >
+        </label>
       </div>
     </header>
-</body>
+
+    <main id="home" class="page-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Your trusted guide</p>
+          <h1 id="hero-title">Medications and active ingredients</h1>
+          <p class="hero-description">
+            Browse drug classifications, explore their sub-categories, and learn how active ingredients work.
+          </p>
+        </div>
+        <div class="hero-decoration" aria-hidden="true"></div>
+        <dl class="statistics">
+          <div class="stat">
+            <dt>Classifications</dt>
+            <dd>11</dd>
+          </div>
+          <div class="stat">
+            <dt>Sub-categories</dt>
+            <dd>159</dd>
+          </div>
+          <div class="stat">
+            <dt>Active ingredients</dt>
+            <dd>461+</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="classifications" aria-labelledby="classifications-title">
+        <div class="section-heading">
+          <p class="eyebrow">Explore</p>
+          <h2 id="classifications-title">Drug classifications</h2>
+        </div>
+
+        <div class="classification-grid">
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 1">01</span>
+              <button class="fav-button" type="button" aria-label="Favorite Anti-infective Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="anti-infective.html">
+              <h3>Anti-infective Drugs</h3>
+              <p>Medicines that kill or stop the growth of bacteria, viruses, fungi, and parasites.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 2">02</span>
+              <button class="fav-button" type="button" aria-label="Favorite Allergy and Respiratory Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="allergy-respiratory.html">
+              <h3>Allergy &amp; Respiratory Drugs</h3>
+              <p>Treatments for allergic reactions, congestion, coughs, and airway narrowing.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 3">03</span>
+              <button class="fav-button" type="button" aria-label="Favorite Cardiovascular Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="cardiovascular.html">
+              <h3>Cardiovascular Drugs</h3>
+              <p>Medicines used to treat conditions affecting the heart and blood vessels.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 4">04</span>
+              <button class="fav-button" type="button" aria-label="Favorite Gastrointestinal Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="gastrointestinal.html">
+              <h3>Gastrointestinal Drugs</h3>
+              <p>Medicines that help manage digestive system conditions and symptoms.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 5">05</span>
+              <button class="fav-button" type="button" aria-label="Favorite Central Nervous System Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="central-nervous-system.html">
+              <h3>Central Nervous System Drugs</h3>
+              <p>Medicines used to treat conditions affecting the brain, nerves, and spinal cord.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 6">06</span>
+              <button class="fav-button" type="button" aria-label="Favorite Endocrine Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="endocrine.html">
+              <h3>Endocrine Drugs</h3>
+              <p>Medicines that support treatment of hormone and gland-related conditions.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 7">07</span>
+              <button class="fav-button" type="button" aria-label="Favorite Musculoskeletal Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="musculoskeletal.html">
+              <h3>Musculoskeletal Drugs</h3>
+              <p>Medicines used for conditions affecting bones, joints, and muscles.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 8">08</span>
+              <button class="fav-button" type="button" aria-label="Favorite Dermatological Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="dermatological.html">
+              <h3>Dermatological Drugs</h3>
+              <p>Medicines applied to or used for conditions affecting the skin.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 9">09</span>
+              <button class="fav-button" type="button" aria-label="Favorite Eye and Ear Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="eye-ear.html">
+              <h3>Eye &amp; Ear Drugs</h3>
+              <p>Medicines used to treat common eye and ear conditions.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 10">10</span>
+              <button class="fav-button" type="button" aria-label="Favorite Hematological Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="hematological.html">
+              <h3>Hematological Drugs</h3>
+              <p>Medicines used to manage conditions involving blood and blood-forming organs.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+
+          <article class="drug-card">
+            <div class="card-header">
+              <span class="number" aria-label="Classification 11">11</span>
+              <button class="fav-button" type="button" aria-label="Favorite Genitourinary Drugs">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+            </div>
+            <a class="card-link" href="genitourinary.html">
+              <h3>Genitourinary Drugs</h3>
+              <p>Medicines used to treat conditions of the urinary and reproductive systems.</p>
+              <span class="card-footer">8 sub-categories <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
