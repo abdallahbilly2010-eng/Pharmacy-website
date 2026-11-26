@@ -1,58 +1,234 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pharmacy Guide</title>
-
-  <!-- Inter Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-  <!-- CSS File -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-  <!-- Header -->
-  <header class="header">
-
-    <div class="header-top">
-
-      <a href="#home" class="logo">
-        <span class="logo-icon">
-          <i class="fa-solid fa-plus"></i>
-        </span>
-
-        <span>Pharmacy Guide</span>
-      </a>
-
-      <button class="login-button" type="button">
-        <i class="fa-regular fa-user"></i>
-        <span>Log in</span>
-      </button>
-
-    </div>
-
-    <!-- Search Bar -->
-    <div class="search-form">
-      <i class="fa-solid fa-magnifying-glass search-icon"></i>
-
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Search classes, sub-categories or ingredients..."
-        aria-label="Search medicines"
-        autocomplete="off"
-      >
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="logo" href="#">
+          <i class="fas fa-prescription-bottle-medical"></i>
+          <span>Pharmacy Guide</span>
+        </a>
+        <button class="login-button" type="button">
+          <i class="fa-regular fa-user"></i>
+          <span>Log in</span>
+        </button>
+      </div>
+      <form class="search-form" role="search" onsubmit="return false">
+        <i class="fas fa-magnifying-glass search-icon"></i>
+        <input class="search-input" type="search" placeholder="Search classifications or sub-categories" aria-label="Search classifications or sub-categories">
+      </form>
     </div>
   </header>
+
+  <main class="page-content">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Your trusted guide</p>
+        <h1>Medications and active ingredients</h1>
+        <p class="hero-description">Browse drug classifications, explore their sub-categories, and learn how active ingredients work.</p>
+      </div>
+      <div class="hero-decoration"></div>
+      <dl class="statistics">
+        <div class="stat"><dt>Classifications</dt><dd>11</dd></div>
+        <div class="stat"><dt>Sub-categories</dt><dd>159</dd></div>
+        <div class="stat"><dt>Active ingredients</dt><dd>461+</dd></div>
+      </dl>
+    </section>
+
+    <section class="classifications">
+      <div class="section-heading">
+        <p class="eyebrow">Explore</p>
+        <h2>Drug classifications</h2>
+      </div>
+      <div class="classification-grid">
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">01</span>
+            <button class="fav-button" type="button" aria-label="Add Anti-infective Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Anti-infective Drugs</h3>
+            <p>Medicines that kill or stop the growth of bacteria, viruses, fungi, and parasites.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">02</span>
+            <button class="fav-button" type="button" aria-label="Add Allergy &amp; Respiratory Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Allergy &amp; Respiratory Drugs</h3>
+            <p>Treatments for allergic reactions, congestion, coughs, and airway narrowing.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">03</span>
+            <button class="fav-button" type="button" aria-label="Add Cardiovascular Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Cardiovascular Drugs</h3>
+            <p>Medicines used to treat conditions affecting the heart and blood vessels.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">04</span>
+            <button class="fav-button" type="button" aria-label="Add Gastrointestinal Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Gastrointestinal Drugs</h3>
+            <p>Medicines that help manage digestive system conditions and symptoms.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">05</span>
+            <button class="fav-button" type="button" aria-label="Add Central Nervous System Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Central Nervous System Drugs</h3>
+            <p>Medicines used to treat conditions affecting the brain, nerves, and spinal cord.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">06</span>
+            <button class="fav-button" type="button" aria-label="Add Endocrine Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Endocrine Drugs</h3>
+            <p>Medicines that support treatment of hormone and gland-related conditions.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">07</span>
+            <button class="fav-button" type="button" aria-label="Add Musculoskeletal Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Musculoskeletal Drugs</h3>
+            <p>Medicines used for conditions affecting bones, joints, and muscles.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">08</span>
+            <button class="fav-button" type="button" aria-label="Add Dermatological Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Dermatological Drugs</h3>
+            <p>Medicines applied to or used for conditions affecting the skin.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">09</span>
+            <button class="fav-button" type="button" aria-label="Add Eye &amp; Ear Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Eye &amp; Ear Drugs</h3>
+            <p>Medicines used to treat common eye and ear conditions.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">10</span>
+            <button class="fav-button" type="button" aria-label="Add Hematological Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Hematological Drugs</h3>
+            <p>Medicines used to manage conditions involving blood and blood-forming organs.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+        <article class="drug-card">
+          <div class="card-header">
+            <span class="number">11</span>
+            <button class="fav-button" type="button" aria-label="Add Genitourinary Drugs to favorites">
+              <i class="fa-regular fa-heart"></i>
+            </button>
+          </div>
+          <a class="card-link" href="#">
+            <h3>Genitourinary Drugs</h3>
+            <p>Medicines used to treat conditions of the urinary and reproductive systems.</p>
+            <div class="card-footer">
+              <span>8 sub-categories</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
