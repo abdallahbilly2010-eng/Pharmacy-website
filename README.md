@@ -22,6 +22,3 @@ This project is designed to help users explore medication classifications easily
 - **Hover Effects:** The cards and icons respond beautifully when hovered over.
 - **Favorites:** A functional "Favorite" (heart) button icon on each card.
 - **Navigation:** Arrow icons indicate clickable links to sub-categories.
-
-## Screenshot
-*(You can drag and drop a screenshot of your website here if you want)*
